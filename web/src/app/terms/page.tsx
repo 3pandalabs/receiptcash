@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { A, CONTACT_PHONE, LegalPage, Mail, Section, UL } from "@/components/legal";
+import { A, LegalPage, Mail, Section, UL } from "@/components/legal";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
@@ -132,7 +132,7 @@ export default function TermsPage() {
 
       <Section id="contact" title="11. Contact">
         <p>
-          3PandaLabs LLC, New Jersey, USA. Questions: <Mail /> or {CONTACT_PHONE}.
+          3PandaLabs LLC, New Jersey, USA. Questions: <Mail />.
         </p>
       </Section>
     </LegalPage>
